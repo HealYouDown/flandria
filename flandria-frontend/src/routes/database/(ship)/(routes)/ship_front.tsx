@@ -75,8 +75,8 @@ export const Route = makeShipRoute<
 export const shipFrontBreadcrumbItems: BreadcrumbItem[] = [
   ...databaseBreadcrumbItems,
   {
-    label: "Ship Flags",
-    href: "/database/ship_flag",
+    label: "Ship Fronts",
+    href: "/database/ship_front",
   },
 ]
 
